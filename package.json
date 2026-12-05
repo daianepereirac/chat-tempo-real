@@ -1,0 +1,21 @@
+{
+  "name": "chat-tempo-real",
+  "version": "1.0.0",
+  "description": "Chat em tempo real com Node.js, HTTP e WebSocket - Desenvolvimento Voltado a Web III",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["chat", "websocket", "nodejs"],
+  "author": "Daiane Pereira Cesar Centurion",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mime-types": "^3.0.2",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
